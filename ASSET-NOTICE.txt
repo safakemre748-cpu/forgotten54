@@ -1,0 +1,15 @@
+THE FORGOTTEN | Original game models
+
+warden.glb     Field investigator in a waxed work coat and industrial respirator
+listener.glb   The Listener, an original creature wearing a porcelain listening plate
+sleeves.glb    First-person stitched glove and work sleeve
+equipment.glb  Nine modeled devices and recoverable mission objects
+
+The geometry, material design, woven-cloth and leather grain, enamel variation
+and tangent-space normal textures in these files were generated specifically for
+this project. No third-party models, scans, audio, photographs or trademarks are
+incorporated in these assets. Source: tools/model-build.mjs.
+
+To the extent possible under law, the creator has waived all copyright and
+related or neighboring rights to these original model assets under CC0 1.0
+Universal. https://creativecommons.org/publicdomain/zero/1.0/

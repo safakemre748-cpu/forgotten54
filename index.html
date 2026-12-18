@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101614">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>The Forgotten · Saha Arşivi</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.min.js","three/addons/":"/vendor/"}}</script></head>
+<body><main id="home">
+<div id="backdrop"></div><div class="mist"></div><div class="shade"></div>
+<header><div class="brand"><span class="mark"><b></b></span><div>SAHA ARŞİVİ<small>THE FORGOTTEN · 1.3</small></div></div>
+<div class="tools"><button class="screenMode" data-go="fullscreen" aria-label="Tam ekran" title="Tam ekran"><i data-i="expand"></i></button><button data-go="audio" id="audioBtn" aria-label="Sesi aç veya kapat" title="Ses"><i data-i="volume"></i></button><button data-go="settings" aria-label="Ayarlar" title="Ayarlar"><i data-i="settings"></i></button></div></header>
+<section class="hero"><div class="kicker"><span></span>1–4 OYUNCU <em>/</em> HAYATTA KALMA KORKUSU</div>
+<h1><small>THE</small>FORGOTTEN</h1><p id="tagline">Gece vardiyası hiç bitmedi.</p>
+<nav class="mainnav"><button class="gold" data-go="solo"><i data-i="play"></i>Tek oyunculu</button><button class="darkbtn" data-go="multi"><i data-i="team"></i>Çok oyunculu</button></nav>
+<nav class="subnav"><button data-go="character"><i data-i="user"></i>Karakter</button><button data-go="maps"><i data-i="map"></i>Haritalar</button><button data-go="help"><i data-i="book"></i>Nasıl oynanır?</button><button data-go="credits"><i data-i="film"></i>Yapımcılar</button></nav>
+</section><button class="location" data-go="maps"><span class="locicon"><i data-i="pin"></i></span><span><small>SEÇİLİ KONUM</small><strong id="locname">Karadere Psikiyatri Hastanesi</strong></span><span class="locedit"><i data-i="layers"></i></span></button>
+<footer><span id="network"><b></b> Sunucuya bağlanılıyor</span><button data-go="profile" id="profileLabel">Saha kaydı</button></footer>
+</main>
+<section id="world" hidden><canvas id="game" tabindex="0" aria-label="Birinci şahıs oyun alanı"></canvas>
+<div class="vignette"></div><div id="hud"><div id="condition"><div id="mission"></div><div id="meters"></div></div><div id="teambar"></div><div id="cross">·</div><div id="prompt"></div><div id="slots"></div><div id="observer"></div><div id="chatlog" aria-live="polite"></div>
+<div id="compass"></div><div id="touch" hidden>
+ <div id="stick" aria-label="Hareket kumandası"><b></b><span></span></div>
+ <div id="touchActions"></div>
+</div></div>
+<div id="handheld" hidden><span>● REC　 IR <b>01</b></span><i></i><span id="tapeTime"></span></div>
+<section id="monitor" aria-label="Güvenlik kameraları" hidden>
+ <div class="readout"><span><i></i><b id="channel"></b></span><time id="camTime"></time></div>
+ <div id="matrix"></div>
+ <div class="camControls">
+  <button data-cam="prev" aria-label="Önceki kamera">←</button><button id="channels" data-cam="grid"></button><button data-cam="next" aria-label="Sonraki kamera">→</button>
+  <button data-cam="ir" aria-pressed="false">Gece görüşü <kbd>F</kbd></button>
+  <button data-cam="exit">Çık <kbd>Q</kbd></button>
+ </div>
+</section></section>
+<section id="loading" hidden><div class="loadbox"><div class="kicker">SAHA BAĞLANTISI</div><h2 id="loadTitle"></h2><p id="loadInfo"></p><progress id="loadBar" max="4" value="0"></progress><p class="muted" id="loadTip"></p></div></section>
+<dialog id="modal"><div id="modalinner"></div><div id="modalNotice" role="status"></div></dialog><div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="/app.js"></script></body></html>
+

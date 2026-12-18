@@ -1,0 +1,1 @@
+Render: Node, branch main, Root Directory boş, Build Command: npm install, Start Command: npm start. Free seçilebilir. Yeni GitHub deposuna ZIP içindeki dosya ve klasörleri yapısını bozmadan yükleyin. Render servisini yeni depoya bağlayın. Eski düzleştirilmiş dosyaları karıştırmayın.

@@ -1,0 +1,10 @@
+The Forgotten — özgün ses arşivi
+
+Bu klasördeki WAV dosyaları tools/audio-generate.mjs içindeki sentez ve
+Foley algoritmalarıyla üretildi. Dışarıdan ses kaydı veya örnek kullanılmadı.
+Sesler 22.050 Hz, 16 bit, tek kanallı PCM biçimindedir. Oyun çalışma anında
+mesafe, yön, oda yankısı, ses düzeyi ve perde değişimini uygular.
+
+Bu ses dosyaları ve üretici betik CC0 1.0 Universal kapsamında sunulur.
+Hakların tamamen terk edilemediği yerlerde CC0 yedek lisansı geçerlidir.
+https://creativecommons.org/publicdomain/zero/1.0/

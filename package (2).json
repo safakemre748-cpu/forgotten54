@@ -1,0 +1,19 @@
+{
+  "name": "the-forgotten",
+  "version": "1.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Birlikte oynanabilen atmosferik bir ka\u00e7\u0131\u015f oyunu",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "build:solo": "node tools/portable.mjs",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "ws": "8.18.3"
+  }
+}

@@ -1,0 +1,12 @@
+The Forgotten — environment assets
+
+The five level layouts, environment geometry, surface patterns, furniture designs and
+sign artwork in maps.js, environment.js, materials.js and fixtures.js were created
+for this project. Their source data is included in these files. The assets are
+generated locally when a level loads and can be modified and used commercially.
+
+To the extent that copyright or related rights apply, these original environment
+assets are made available under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js is a separate dependency and retains its MIT license.
